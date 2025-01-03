@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.DS_Store
+.vscode/
+.claude/
+.vite-cache/
+*.zip
+*.code-workspace
+*.tsbuildinfo
