@@ -1,0 +1,20 @@
+to find the number of words in a file.
+using commander cli.
+Essay
+1)	Write an essay on advantages and disadvantages of using social media for communication. 
+2)	Write an essay on challenges and benefits of studying in a multicultural environment.
+3)	Write an essay on how teamwork contributes to achieving goals in Engineering projects.
+4)	Write an essay on contribution of communication skills to career advancement in engineering. 
+5)	Write an essay on how ethics and values influence professional behavior in the workplace. 
+
+Letter
+1)	Draft a formal letter to a company requesting sponsorship for your college's annual technical fest. 
+2)	Compose a formal letter to the head of the transportation department requesting a change in the bus timings for first-year students. 
+3)	write a formal letter to the principal of your college requesting permission to organize technical workshop.
+4)	Draft a formal letter to the manager of a manufacturing company requesting an industrial visit for your batch of first-year engineering students. 
+
+Resume
+1)	If you have no prior work experience, how would you structure your resume to emphasize your academic achievements and extracurricular activities?
+2)	You are applying for an internship in a tech company; how would you describe your proficiency in software tools and programming languages on your resume without exaggerating?
+3)	You are applying for an internship in a tech company; how would you tailor your resume to highlight your technical skills?
+4)	How would you structure your resume if you were applying for a leadership position in a student organization?
