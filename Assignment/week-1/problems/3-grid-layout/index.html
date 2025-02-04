@@ -11,7 +11,9 @@
             margin: 0 auto;
             display: grid;
             grid-template-columns: 1fr 2fr;
-            gap: 10px;
+            gap: 5px;
+            align-items: center; /* Vertical Center */
+            justify-content: center; /* Horizontal Center */
         }
 
         .left {
@@ -20,6 +22,11 @@
 
         .right {
             background-color: blue;
+        }
+        .left, .right {
+            display: flex;
+            align-items: center;  /* Vertically center */
+            justify-content: center; /* Horizontally center */
         }
     </style>
 </head>
