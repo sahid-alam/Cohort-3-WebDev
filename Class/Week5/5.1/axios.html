@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Add the axios library -->
+    <head><script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script></head>
+</head>
+<body>
+    Post
+    <h3 id="title"></h3>
+    <div id="post"></div>
+    <script>
+        // background requests are made using axios
+        async function getRecentPost() {
+            console.log("Before fetch");
+            const res = await axios.get("https://jsonplaceholder.typicode.com/posts/1");
+            // axios will convert the data by default
+            console.log(res.data);
+            console.log("After fetch");
+            document.getElementById("title").innerHTML = res.data.title;
+            document.getElementById("post").innerHTML = res.data.body;
+        }
+        getRecentPost();
+    </script>
+</body>
+</html>
