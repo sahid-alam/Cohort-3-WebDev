@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cors</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <input type="text" id="a" placeholder="firstValue"></input>
+    <input type="text" id="b" placeholder="secondValue"></input>
+    <button onclick="sendRequest()">Find Sum</button>
+
+    <script>
+        async function sendRequest(){
+            const response = await axios.post("http://localhost:3000/sum", {
+                // what is the data that you want to send to the server
+                a: document .getElementById("a").value, 
+                b: document .getElementById("b").value
+            })
+            console.log(response.data);
+        }
+    </script>
+</body>
+</html>
