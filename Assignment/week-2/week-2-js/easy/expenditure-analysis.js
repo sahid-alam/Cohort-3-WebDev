@@ -14,7 +14,22 @@
 */
 
 function calculateTotalSpentByCategory(transactions) {
-  return [];
+  const categories = {};
+  transactions.forEach((transactions) => {
+    category = transactions.category;
+    price = transactions.price;
+    if (category in categories) {
+      categories[category] += price;
+    } else {
+      categories[category] = price;
+    }
+    
+  });
+  const result = [];
+  for (const category in categories) {
+    result.push({category: category, totalSpent: categories[category]})
+  }
+  return result;
 }
 
 module.exports = calculateTotalSpentByCategory;
