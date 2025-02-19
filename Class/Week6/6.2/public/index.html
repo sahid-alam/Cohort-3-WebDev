@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.7.7/axios.min.js"></script>
+    
+    <script>
+        function updateUI(){
+            const token = localStorage.getItem("token");
+            if(token){
+                // User is logged in, hide signup/signin and show logout
+                document.querySelector(".signup").style.display = "none";
+                document.querySelector(".signin").style.display = "none";
+                document.querySelector(".logout").style.display = "block";
+                getUserInfo();
+                
+            } else{
+                // User is not logged in, show signin and signup
+                document.querySelector("#signup-username").value = ""
+                document.querySelector("#signup-password").value = ""
+                document.querySelector("#signin-username").value = ""
+                document.querySelector("#signin-password").value = ""
+
+                document.querySelector(".signup").style.display = "block";
+                document.querySelector(".signin").style.display = "block";
+                document.querySelector(".logout").style.display = "none";
+                document.getElementById("information").innerHTML = "" // Clear user info
+            }
+        }
+        
+        async function signup(){
+            const username = document.querySelector("#signup-username").value // have to do .value for getting the input
+            const password = document.querySelector("#signup-password").value
+
+            await axios.post("http://localhost:5500/signup", {
+                username: username,
+                password: password
+            });
+            
+            alert("you are signed up")
+
+            // Clear input fields
+            username.value = "";
+            password.value = "";
+            
+            // Hide only the signup form, keep sign-in visible
+            document.querySelector(".signup").style.display = "none";
+        }
+
+        async function signin(){
+            const username = document.querySelector("#signin-username").value // have to do .value for getting the input
+            const password = document.querySelector("#signin-password").value
+
+            const response = await axios.post("http://localhost:5500/signin", {
+                username: username,
+                password: password
+            });
+
+            localStorage.setItem("token", response.data.token);
+            //                    name and value
+
+            alert("you are signed in")
+
+            // Clear input fields
+            username.value = "";
+            password.value = "";
+
+            updateUI(); // Refresh UI after signin
+        }
+
+        async function getUserInfo(){
+            try {
+                const token = localStorage.getItem("token")
+                if(!token){
+                    document.getElementById("information").innerHTML = "Not logged in.";
+                    return;
+                }
+                const response = await axios.get("http://localhost:5500/me", {
+                    headers: {
+                        token: localStorage.getItem("token")
+                    }
+            })
+            document.getElementById("information").innerHTML = `username: ${response.data.username} , password: ${response.data.password}`
+            } catch (error){
+                console.error("Error fetching user info:", error)
+                document.getElementById("information").innerHTML = "Error fetching user data.";
+            }
+        }
+        getUserInfo();
+
+        function logout(){
+            localStorage.removeItem("token");
+            alert("You have logged out!")
+            updateUI();
+        }
+        
+        // Run updateUI when the page loads
+        window.onload = updateUI;
+        
+    </script>
+</head>
+<body>
+    <div class="signup">
+        signup
+        <input id="signup-username" type="text" name="username" placeholder="Username">
+        <input id="signup-password" type="password" name="password" placeholder="Password">
+        <button onclick="signup()">Submit</button>
+    </div>
+
+    <div class="signin">
+        Signin
+        <input id="signin-username" type="text" name="username" placeholder="Username">
+        <input id="signin-password" type="password" name="password" placeholder="Password">
+        <button onclick="signin()">Submit</button>
+    </div>
+
+    <div class="userinfo">
+        User Information
+        <div id="information"></div>
+    </div>
+
+    <div class="logout">
+        <button class="logoutbtn" onclick="logout()">Logout</button>
+    </div>
+</body>
+</html>
