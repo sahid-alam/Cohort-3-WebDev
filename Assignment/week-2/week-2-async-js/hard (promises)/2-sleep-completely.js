@@ -5,6 +5,13 @@
  */
 
 function sleep(milliseconds) {
+    // don't have any clue to solve this problem
+    return new Promise((resolve) => {
+        let startTime = new Date().getTime();
+        while (new Date().getTime() < startTime + milliseconds);
+        resolve();
+    });
 }
+
 
 module.exports = sleep;
