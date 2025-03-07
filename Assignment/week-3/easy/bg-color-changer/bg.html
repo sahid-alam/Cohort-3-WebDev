@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BG-Color-Changer</title>
+    <link rel="stylesheet" href="bg.css">
+    <script defer src="bg.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h1>Background Color Changer</h1>
+        </div>
+        <div class="colorcontainer">
+            <div class="colors">
+                <button onclick="changeColor('red')">Red</button>
+                <button onclick="changeColor('green')">Green</button>
+                <button onclick="changeColor('blue')">Blue</button>
+                <button onclick="changeColor('yellow')">Yellow</button>
+                <button onclick="changeColor('purple')">Purple</button>
+                <button onclick="changeColor('white')">Default</button>
+
+
+            </div>
+        </div>
+        <div class="custom-color">
+            <input type="text" id="colorInput" placeholder="Enter Hex Code or Color Name">
+            <button id="addCustomColor" onclick="addCustomColor()">Add Color</button>
+        </div>
+
+        <div class="preview">
+            <p>Current Background: <span id="currentColor">Default</span></p>
+        </div>
+    </div>
+</body>
+</html>
