@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #eeeeee;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 90vw;
+    margin: 50px auto;
+}
+
+.form-builder {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 48%;
+}
+
+/* headong */
+.form-builder h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+/* Label */
+.form-builder label {
+    font-size: 16px;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Select and Input */
+.form-builder select,
+.form-builder input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Button */
+.form-builder button {
+    width: 100%;
+    background-color: #681bf5;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in, transform 0.2s ease-in;
+}
+
+.option-btn {
+    margin-bottom: 10px;
+    background-color: blue;
+}
+
+/* Button Hover Effect */
+.form-builder button:hover {
+    background-color: #4206d9;
+    transform: scale(1.01);
+}
+
+.form-preview {
+    align-items: right;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 48%;
+}
+
+/* Heading */
+.form-preview h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Empty State */
+.form-preview p {
+    color: #888;
+    font-style: italic;
+}
+
+/* Added Fields */
+.form-preview .field {
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+/* Input Fields */
+.form-preview input[type="text"],
+.form-preview input[type="checkbox"],
+.form-preview input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Field Label */
+.form-preview label {
+    font-size: 16px;
+    font-weight: 500;
+    /* margin-bottom: 5px; */
+}
+
+.field{
+    display: flex;
+
+
+}
+.form-preview input[type="text"],
+.form-preview input[type="checkbox"],
+.form-preview input[type="radio"] {
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Space between checkbox/radio and label */
+.form-preview .field label{
+    margin-right: 8px;
+}
+
+/* Add some space between fields */
+.form-preview input[type="checkbox"],
+.form-preview input[type="radio"] {
+    margin-right: 10px;
+}

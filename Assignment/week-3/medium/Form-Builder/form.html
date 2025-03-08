@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form-Builder</title>
+    <link rel="stylesheet" href="form.css">
+    <script type="module" src="form.js"></script>
+</head>
+<body>
+    <div class="container">
+
+        <div class="form-builder">
+            <h2>Form Builder</h2>
+            <div class="form-group">
+                <label for="field-type">Select Field Type</label>
+                <select name="field-type" id="field-type">
+                    <option value="text">Text Input</option>
+                    <option value="checkbox">Checkbox</option>
+                    <option value="radio">Radio Button</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="field-label">Field Label</label>
+                <input type="text" id="field-label" placeholder="Enter field name">
+            </div>
+            <div class="option-btn"></div>
+            <button id="add-field-btn">Add Field</button>
+        </div>
+
+        <div class="form-preview">
+            <h2>Form Preview</h2>
+            <div id="preview-area">
+                <!-- Dynamically added fields will appear here -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
