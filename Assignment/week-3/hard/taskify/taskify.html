@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskify</title>
+
+    <link rel="stylesheet" href="taskify.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="container">
+
+        <h2>Taskify - Task Management App</h2>
+
+        <div class="board">
+
+            <!-- to do section -->
+            <div class="column">
+                <h3>To Do</h3>
+                <div class="task-list" id="todo"
+                ondragover="allowDrop(event)"
+                ondrop="drop(event, 'todo')"
+                ondragleave="dragLeave(event)">
+                <p class="empty-msg">No tasks here yet</p>
+                    <!-- task will be apear here -->
+                </div>
+                <button class="add-new-btn" onclick="openModal('todo')">
+                    <span>Add new</span>
+                    <span class="plus-icon">+</span>
+                </button>
+            </div>
+
+            <!-- progress section -->
+            <div class="column">
+                <h3>In Progress</h3>
+                <div class="task-list" id="inprogress"
+                ondragover="allowDrop(event)"
+                ondrop="drop(event, 'inprogress')"
+                ondragleave="dragLeave(event)">
+                <p class="empty-msg">No tasks here yet</p>
+                    <!-- task will be apear here -->
+                </div>
+                <button class="add-new-btn" onclick="openModal('inprogress')">
+                    <span>Add new</span>
+                    <span class="plus-icon">+</span>
+                </button>
+            </div>
+
+            <!-- under review section -->
+            <div class="column">
+                <h3>Under Review</h3>
+                <div class="task-list" id="underreview"
+                ondragover="allowDrop(event)"
+                ondrop="drop(event, 'underreview')"
+                ondragleave="dragLeave(event)">
+                <p class="empty-msg">No tasks here yet</p>
+                    <!-- task will be apear here -->
+                </div>
+                <button class="add-new-btn" onclick="openModal('underreview')">
+                    <span>Add new</span>
+                    <span class="plus-icon">+</span>
+                </button>
+            </div>
+
+            <!-- Finished section -->
+            <div class="column">
+                <h3 style="color: rgb(3, 169, 0);">Finished</h3>
+                <div class="task-list" id="finished"
+                ondragover="allowDrop(event)"
+                ondrop="drop(event, 'finished')"
+                ondragleave="dragLeave(event)">
+                <p class="empty-msg">No tasks here yet</p>
+                    <!-- task will be apear here -->
+                </div>
+                <button class="add-new-btn" onclick="openModal('finished')">
+                    <span>Add new</span>
+                    <span class="plus-icon">+</span>
+                </button>
+            </div>
+
+            <!-- task model (hidden) -->
+            <div class="overlay" id="overlay"></div>
+             <div class="model" id="taskModel">
+                <div class="model-content">
+
+                    <h3>Add New Task</h3>
+
+                    <input type="text" id="taskTitle" placeholder="Enter Task Title">
+
+                    <textarea name="" id="taskDescription" placeholder="Enter Task Description"></textarea>
+
+                    <label for="taskPriority" id="newlabel">Priority</label>
+                    <select name="" id="taskPriority">
+                        <option value="Urgent">Urgent</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+
+                    <label for="taskDueDate" id="newlabel">Due Date:</label>
+                    <input type="date" id="taskDueDate">
+
+                    <div class="modal-buttons">
+                        <button class="model-btn" onclick="addTask()">Add task</button>
+                        <button class="model-btn" onclick="closeModel()">Cancel</button>
+                    </div>
+                </div>
+             </div>
+
+        </div>
+    </div>
+    <script  src="taskify.js"></script>
+
+</body>
+</html>
