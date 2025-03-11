@@ -5,6 +5,12 @@ const app = express();
 
 function logRequests(req, res, next) {
     // write the logic for request log here
+    // console.log(`${req.method}`); my logic
+
+    // from solution
+    let log = `${req.method} ${req.url} - ${new Date().toISOString()}`;
+    console.log(log);
+    next();
 }
 
 app.use(logRequests);
