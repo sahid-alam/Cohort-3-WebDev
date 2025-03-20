@@ -4,7 +4,7 @@ require('dotenv').config();
 // Connect to MongoDB
 const connectToDatabase = async () => {
     try {
-        await mongoose.connect(process.env.MONGO_URI);
+        await mongoose.connect("mongodb+srv://sahidalam2709:<password>@cluster0.jod3z.mongodb.net/taskify");
         console.log("Database connected");
     } catch (error) {
         console.error("Database connection failed:", error);
