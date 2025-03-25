@@ -1,1 +1,151 @@
-  /* start from here */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #121212;
+    /* linear-gradient(135deg, rgba(147, 112, 219, 0.6), rgba(138, 43, 226, 0.6)),
+    radial-gradient(circle at 54% 113%, rgba(108, 38, 255, 0.3), rgba(242, 89, 255, 0)),
+    radial-gradient(circle at 28% 0, rgba(213, 189, 245, 0.3), rgba(250, 247, 254, 0)); */
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* main container */
+.container {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #bbbbbb;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  color: #cccccc; 
+  text-align: left;
+}
+
+/* Input Fields */
+input {
+  padding: 10px;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  background-color: #262626; 
+  color: #ffffff; 
+}
+/* for highlight when click */
+input:focus {
+  outline: none;
+  border-color: #27a481; 
+  /* border-color: #21d0e7;  */
+}
+
+/* Button Styling */
+button {
+  padding: 10px;
+  background-color: #27a481; 
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background-color: #358476;
+}
+
+a {
+  color: #2dc4d2;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Error Message */
+.error-message {
+  color: #ff5252; /* Bright red */
+  background: #3b0000; /* Dark red background */
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 14px;
+  display: none; /* Hidden by default */
+}
+
+/* Success Message */
+.success-message {
+  color: #4caf50; /* Green */
+  background: #003b00; /* Dark green background */
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 14px;
+  display: none; /* Hidden by default */
+}
+
+#response-message {
+  margin-top: 20px;
+  text-align: center;
+  color: #2684ef;
+}
+
+/* New styles for the todo list */
+#todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+
+#todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+#todo-list li span {
+  flex-grow: 1;
+}
+
+#todo-list li button {
+  padding: 6px 12px;
+  background-color: #FFF;
+  transition: background-color 0.3s;
+  color: black;
+}
+
+#todo-list li button:hover {
+  background-color: #e0e0e0;
+}
+
+#response-message a {
+  color: #ff2f00; /* Adjust color for better visibility */
+  text-decoration: underline;
+}
+
