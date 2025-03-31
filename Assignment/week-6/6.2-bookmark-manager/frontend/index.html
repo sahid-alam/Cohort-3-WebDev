@@ -10,11 +10,18 @@
   <div class="container">
     <h1>Bookmark Manager</h1>
 
-    <div class="input-container">
+    <div class="input-section">
       <input type="text" id="bookmark-url" placeholder="Enter bookmark URL" />
       <input type="text" id="bookmark-category" placeholder="Enter category" />
       <button id="add-bookmark-btn">Add Bookmark</button>
     </div>
+
+    <div class="search-section">
+      <input type="text" id="search-input" placeholder="Search bookmarks..." />
+      <button id="search-btn">Search</button>
+    </div>
+    
+    <button id="filter-favorites-btn">Show Favorites Only</button>
 
     <ul id="bookmark-list"></ul>
   </div>
