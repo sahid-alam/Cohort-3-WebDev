@@ -46,7 +46,8 @@ body {
     right: 0;
     bottom: 0;
     border-radius: 50%;
-    background: conic-gradient(#3498db var(--progress, 0%), #4b5563 0);
+    /* background: conic-gradient(#3498db var(--progress, 0%), #4b5563 0); */
+    background: conic-gradient(#4b5563 var(--progress, 0%), #3498db 0); /* for clockwise motion*/
     mask: radial-gradient(transparent 65%, black 66%);
     -webkit-mask: radial-gradient(transparent 65%, black 66%);
   }
