@@ -26,6 +26,7 @@ const PetAdoptionForm = () => {
         email: "",
         phone: ""
     });
+
     const handleChange = (event) => {
         /* The code snippet `const { name, value } = event.target;` is extracting the `name` and `value`
         properties from the event target object. In this case, it is typically used in an input
@@ -59,6 +60,7 @@ const PetAdoptionForm = () => {
             alert("Please fill out all fields");
             return;
         }
+        
         /* The line `const hasErrors = Object.values(errors).some((val) => val);` is checking if there are any
         errors present in the `errors` object. */
         const hasErrors = Object.values(errors).some((val) => val);
