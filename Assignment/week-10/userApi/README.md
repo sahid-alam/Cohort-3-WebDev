@@ -14,9 +14,9 @@ Create a React component that fetches random user data using the `https://random
 ## Future Improvements
 
 - Add a loading indicator while users are being fetched.
-- Implement error handling and retry logic for failed requests.
+- Implement error handling and retry logic for failed requests.xx
 - Customize the number of users fetched per request.
 
 ## Refecrence UI
 
-![Image](https://utfs.io/f/A8JZzw0Laf9jyvMCIikuNmbLHSZhjdl15eEqAOaxiK6o7wRp)
+![Image](https://utfs.io/f/A8JZzw0Laf9jyvMCIikuNmbLHSZhjdl15eEqAOaxiK6o7wRp)x
