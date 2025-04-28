@@ -1,0 +1,10 @@
+1. used the symantic nav tag to build the navbar
+2. 100vh height in maincontainer
+3. 10% height in navbar
+4. used main tag in mainsection, and added class
+5. add class to sidebar and adjusted the spaces by adding justify contetn space evenly in the mainSectionContainer and adjusting the width of sidebar and main section 
+6. added class tendingSectionMainContainer, added width height and margin auto to space evenly.
+7. added class popularArtistMainContainer, added width height and margin auto to space evenly.
+8. added overflow-y : scroll to mainsection
+9. making trending card : add class trendingCardMainContainer
+10. inside trendingCard component used arr.map to render diff card components

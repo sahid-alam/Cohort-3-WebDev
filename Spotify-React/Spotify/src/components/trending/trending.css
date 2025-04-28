@@ -1,0 +1,15 @@
+.trendingSectionMainContainer {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 64%;
+    /* margin: auto; for evenly space */
+    margin-left: 0;
+    padding: 1rem 0 0 1.5rem;
+}
+
+.trendingSectionMainContainer span {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-left: 10px;
+    letter-spacing: -0.5px; /* or any negative value */
+}
