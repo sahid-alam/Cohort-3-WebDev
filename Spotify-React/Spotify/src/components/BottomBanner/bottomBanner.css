@@ -1,0 +1,37 @@
+.bottomBannerMainContainer {
+    position: relative;
+    /* border: 2px solid red; */
+    background-image: linear-gradient(to right, #AE2896, #519AF4);
+    height: 9%;
+    /* padding: 1rem; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.textcontainer {
+    margin: 0.5rem;
+    margin-left: 1rem;
+    margin-top: 0.8rem;
+}
+
+.textcontainer h4 {
+    font-size: 14px;
+}
+
+.textcontainer p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.bottomBannerMainContainer button {
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 50px;
+    border: none;
+    padding: 0.5rem 2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    margin-right: 1.5rem;
+}
